@@ -1,0 +1,29 @@
+{
+  "manifest_version": 1,
+  "type": "WebApp",
+  "meta": {
+    "name": "Tenno Overlay RU Inventory Bridge",
+    "author": "Tenno Overlay RU",
+    "version": "0.12.0",
+    "minimum-overwolf-version": "0.311.0.6",
+    "description": "Reads Warframe inventory via Overwolf Game Events for the local Tenno Overlay RU app.",
+    "icon": "icon.png"
+  },
+  "permissions": ["GameInfo", "FileSystem"],
+  "data": {
+    "game_targeting": {"type": "none"},
+    "game_events": [8954],
+    "launch_events": [{
+      "event": "GameLaunch",
+      "event_data": {"game_ids": [8954]},
+      "start_minimized": true
+    }],
+    "start_window": "background",
+    "windows": {
+      "background": {
+        "file": "background.html",
+        "is_background_page": true
+      }
+    }
+  }
+}
